@@ -1,0 +1,16 @@
+[
+  { "id": 1, "location": { "lat": 30.7333, "lng": 76.7794 }, "severity": "High", "weather": "Rain", "timeOfDay": "Night", "date": "2023-11-12", "roadType": "Highway", "vehicleType": "Truck", "cause": "Overspeed", "description": "Multi-vehicle collision on main highway during heavy rain." },
+  { "id": 2, "location": { "lat": 30.7350, "lng": 76.7800 }, "severity": "Medium", "weather": "Fog", "timeOfDay": "Morning", "date": "2023-11-13", "roadType": "City Road", "vehicleType": "Car", "cause": "Poor Visibility", "description": "Rear-end collision at intersection." },
+  { "id": 3, "location": { "lat": 30.7310, "lng": 76.7780 }, "severity": "High", "weather": "Clear", "timeOfDay": "Night", "date": "2023-11-15", "roadType": "Highway", "vehicleType": "Bike", "cause": "Drunk Driving", "description": "Vehicle slid off the road into a divider." },
+  { "id": 4, "location": { "lat": 30.7380, "lng": 76.7820 }, "severity": "Low", "weather": "Clear", "timeOfDay": "Day", "date": "2023-11-18", "roadType": "Residential", "vehicleType": "Car", "cause": "Tailgating", "description": "Minor fender bender in parking lot." },
+  { "id": 5, "location": { "lat": 30.7345, "lng": 76.7815 }, "severity": "High", "weather": "Rain", "timeOfDay": "Night", "date": "2023-11-20", "roadType": "City Road", "vehicleType": "Bus", "cause": "Slippery Road", "description": "Bus skidded hitting a stationary vehicle." },
+  { "id": 6, "location": { "lat": 30.7325, "lng": 76.7790 }, "severity": "Medium", "weather": "Snow", "timeOfDay": "Morning", "date": "2023-11-22", "roadType": "Highway", "vehicleType": "Car", "cause": "Overspeed", "description": "Car crashed into safety barriers." },
+  
+  { "id": 7, "location": { "lat": 28.7041, "lng": 77.1025 }, "severity": "High", "weather": "Fog", "timeOfDay": "Morning", "date": "2023-12-01", "roadType": "Expressway", "vehicleType": "Truck", "cause": "Poor Visibility", "description": "Pile-up involving 4 vehicles." },
+  { "id": 8, "location": { "lat": 28.7060, "lng": 77.1000 }, "severity": "High", "weather": "Rain", "timeOfDay": "Evening", "date": "2023-12-02", "roadType": "Highway", "vehicleType": "Car", "cause": "Overspeed", "description": "Car flipped over due to hydroplaning." },
+  { "id": 9, "location": { "lat": 28.7020, "lng": 77.1050 }, "severity": "Medium", "weather": "Clear", "timeOfDay": "Night", "date": "2023-12-03", "roadType": "City Road", "vehicleType": "Bike", "cause": "No Helmet", "description": "Bike skid at a sharp turn." },
+  { "id": 10, "location": { "lat": 28.7055, "lng": 77.1035 }, "severity": "Low", "weather": "Clear", "timeOfDay": "Day", "date": "2023-12-04", "roadType": "City Road", "vehicleType": "Auto", "cause": "Sudden Brake", "description": "Auto hit from behind by a car." },
+  { "id": 11, "location": { "lat": 28.7080, "lng": 77.1015 }, "severity": "High", "weather": "Fog", "timeOfDay": "Night", "date": "2023-12-05", "roadType": "Highway", "vehicleType": "Truck", "cause": "Drowsiness", "description": "Truck collided with divider." },
+  
+  { "id": 12, "location": { "lat": 19.0760, "lng": 72.8777 }, "severity": "Medium", "weather": "Rain", "timeOfDay": "Morning", "date": "2023-12-10", "roadType": "City Road", "vehicleType": "Car", "cause": "Pothole", "description": "Tire burst hitting a pothole." }
+]
